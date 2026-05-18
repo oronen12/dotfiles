@@ -30,6 +30,7 @@ dotfiles/
   fast-syntax-highlighting, zsh-autocomplete, zsh-history-substring-search,
   zsh-autopair, zsh-you-should-use
 - **Powerlevel10k** theme
+- **TPM** (tmux plugin manager) + all plugins declared in `tmux.conf`
 - **nvm**
 - All dotfiles above, **symlinked** into place
 
